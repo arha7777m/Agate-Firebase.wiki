@@ -57,6 +57,7 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Untuk menyimpan pro
 ### 4.1 Class Diagram
 
 ### 4.2 Activity Diagram
+![image](https://user-images.githubusercontent.com/57084294/136251462-5b92bf9d-ba3f-4e75-bbd4-923725059acc.png)
 
 ## 5. Administrative Data
 ### 5.1 Other
