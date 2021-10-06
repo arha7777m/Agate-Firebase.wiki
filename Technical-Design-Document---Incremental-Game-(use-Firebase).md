@@ -81,10 +81,10 @@ Use Cloud (Firebase), karena memori lebih hemat dan juga sulit untuk dimanipulas
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
-
+![image](https://user-images.githubusercontent.com/57084294/136268658-5c01af25-9e58-451b-8646-2fe6b66411af.png)
 
 ### 4.2 Activity Diagram
-![image](https://user-images.githubusercontent.com/57084294/136254598-c8b07f5b-5e50-4109-a3bf-5a5fa92efaa1.png)
+![image](https://user-images.githubusercontent.com/57084294/136268483-f9a6eecd-f091-428e-a2bc-694a717097ec.png)
 
 ## 5. Administrative Data
 ### 5.1 Other
@@ -106,4 +106,3 @@ Code ini memudahkan developer setiap ada event yang ingin diberi achievement.
 - Untuk memunculkan achievement ini, tambahkan fungsi UnlockAchievement(AchievementType, pesan).
 - Run, lalu saat event tersebut terpanggil maka gameobject achievement akan muncul.
 
-## 7. Other Notes
