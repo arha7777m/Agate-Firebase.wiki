@@ -44,14 +44,40 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Untuk menyimpan pro
 
 ## 3. Technical Feature
 ### 3.1 Auto Collect 
+#### 3.1.1 Use Function CollectPerSecond()
+Fungsi ini menambahkan gold secara otomatis dengan rate yang telah ditentukan. Fungsi ini dipanggil pada void Update().
+#### 3.1.2 Use IENumerator
+Metode ini akan mengambilkan nilai gold tiap waktu yang telah ditentukan. Fungsi ini juga dipanggil pada void Update().
+#### Selected Implementation
+Fungsi CollectPerSecond(). Karena lebih efisien dibanding menggunakan IENumerator.
 
-### 3.3 Unlocked Resource
+### 3.2 Unlocked Resource
+#### 3.2.1 Show All at the beginning
+Semua resources dimunculkan diawal game.
+#### 3.2.2 Show resources gradually
+Resource muncul secara bertahap setiap satu resource sebelumnya dibuka.
+#### Selected Implementation
+Show resources gradually. Karena dengan memunculkan resources secara bertahap, membuat player tetap ingin bermain dengan adanya hal baru.
 
-### 3.4 Upgrade Resource
+### 3.3 Upgrade Resource
+#### Implementation
+Resource dapat diupgrade jika gold yang dimiliki telah mencukupi.
 
-### 3.5 Achievement
+### 3.4 Achievement
+#### 3.4.1 Manually assign
+Setiap event yang akan memunculkan achievement, harus meng-assign terlebih dahulu gameobject achievement.
+#### 3.4.2 Use Singleton
+Setiap event yang akan memunculkan achievement, langsung memanggil satu script tanpa perlu meng-assignnya.
+#### Selected Implementation
+Use singleton. Lebih efektif, hemat memori.
 
-### 3.6 Save System
+### 3.5 Save System
+#### 3.5.1 Use PlayerPrefs
+Menyimpan nilai gold menggunakan PlayerPrefs.SetInt().
+#### 3.5.2 Use Cloud (Firebase)
+Menyimpan nilai gold pada cloud dengan langsung menggunakan fungsi yang disediakan Firebase.
+#### Selected Implementation
+Use Cloud (Firebase), karena memori lebih hemat dan juga sulit untuk dimanipulasi.
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
