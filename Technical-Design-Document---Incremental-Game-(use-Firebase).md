@@ -1,9 +1,9 @@
 # Technical Design Document Incremental Game (Use Firebase)
 
 ## Content History
-|Time|Ver|Author|Changes|
-|09-09-2021|0.0|Agate|Inisiasi Project|
-|02-10-2021|0.1|Arham|Add local save|
+| Time | Ver | Author | Changes |
+| 09-09-2021 | 0.0 | Agate |Inisiasi Project|
+| 02-10-2021 | 0.1 | Arham | Add local save|
 |03-10-2021|0.2|Arham|Add cloud save|
 
 ## Table of content
