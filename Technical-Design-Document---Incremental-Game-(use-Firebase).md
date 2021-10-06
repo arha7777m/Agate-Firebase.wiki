@@ -95,5 +95,15 @@ Use Cloud (Firebase), karena memori lebih hemat dan juga sulit untuk dimanipulas
 | Package Name | com.arhamgt.incrementalgame | |
 
 ## 6. Reusable Codes
+### 6.1 Achievement
+#### 6.1.1 Description
+Code ini memudahkan developer setiap ada event yang ingin diberi achievement.
+#### 6.1.2 How to use
+- Pada hierarchy, tambahkan gameobject kosong, lalu tambahkan komponen script AchievementController.cs.
+- Assign gameobject Achievement pada script ini.
+- Jika ingin menambahkan jenisnya, tambahkan pada enum AchievementType
+- Isi setiap achievement yang diinginkan dengan menambah kata kunci, serta pesan achievement tersebut.
+- Untuk memunculkan achievement ini, tambahkan fungsi UnlockAchievement(AchievementType, pesan).
+- Run, lalu saat event tersebut terpanggil maka gameobject achievement akan muncul.
 
 ## 7. Other Notes
