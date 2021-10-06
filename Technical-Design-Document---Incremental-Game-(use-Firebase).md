@@ -25,9 +25,9 @@ Incremental game ditargetkan untuk pemain casual, dimana mereka bermain disela a
 ### 2.2 Tools Used
 | Users | Tools | Use |
 | ----- | ----- | --- |
-| *Programmer* | Unity | v2019.3.3f1 |
-| *Programmer* | AndroidSDK | v |
-| *Programmer* | Firebase | v8.3.0 |
+| Programmer | Unity | v2019.3.3f1 |
+| Programmer | AndroidSDK | v31 |
+| Programmer | Firebase | v8.3.0 |
 ### 2.3 Engines & Middleware
 Game ini akan dibuat dengan menggunakan Unity2D game engine. Untuk menyimpan progress nya akan digunakan penyimpanan local dan Cloud dengan menggunakan firebase.
 ### 2.4 File Format
@@ -39,8 +39,8 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Untuk menyimpan pro
 #### 2.5.1 Technical Spesification
 | Type | Description |
 | ---- | ----------- |
-| *Platform:* | Android(Mobile) |
-| *Programming Language:* | C# |
+| Platform | Android(Mobile) |
+| Programming Language | C# |
 
 ## 3. Technical Feature
 ### 3.1 Auto Collect 
@@ -59,17 +59,13 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Untuk menyimpan pro
 ### 4.2 Activity Diagram
 
 ## 5. Administrative Data
-### 5.1 Server
-| Item | Value | Note |
-| ---- | ----- | ---- |
-| Host IP | | |
-### 5.2 Database
-| Item | Value | Note |
-| ---- | ----- | ---- |
-| Host IP | |
-### 5.3 Other
+### 5.1 Other
 | Item | Value | Note |
 | ---- | ----- | ---- |
 | Google Firebase | Member | arham@gmail.com (owner) & mentordga@gmail.com (editor) |
 | Project ID | dilo---incremental-game-cf780 | |
 | Package Name | com.arhamgt.incrementalgame | |
+
+## 6. Reusable Codes
+
+## 7. Other Notes
