@@ -81,7 +81,7 @@ Use Cloud (Firebase), karena memori lebih hemat dan juga sulit untuk dimanipulas
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
-![image](https://user-images.githubusercontent.com/57084294/136268658-5c01af25-9e58-451b-8646-2fe6b66411af.png)
+![image](https://user-images.githubusercontent.com/57084294/136269520-10471e01-2e49-4291-8ca8-ffe9b3dc8f2f.png)
 
 ### 4.2 Activity Diagram
 ![image](https://user-images.githubusercontent.com/57084294/136268483-f9a6eecd-f091-428e-a2bc-694a717097ec.png)
