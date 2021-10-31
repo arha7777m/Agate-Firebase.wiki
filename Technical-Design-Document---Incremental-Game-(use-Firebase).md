@@ -84,7 +84,7 @@ Use Cloud (Firebase), karena memori lebih hemat dan juga sulit untuk dimanipulas
 ![image](https://user-images.githubusercontent.com/57084294/136271342-b9f640f7-f956-4df9-9867-477a37fe264e.png)
 
 ### 4.2 Activity Diagram
-![image](https://user-images.githubusercontent.com/57084294/139591456-18e39567-e6dd-4d0c-975a-081f94bf9db8.png)
+![image](https://user-images.githubusercontent.com/57084294/139591517-03f2d749-0126-41ee-9729-cb5b8f187806.png)
 
 ## 5. Administrative Data
 ### 5.1 Other
